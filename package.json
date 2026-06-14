@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-plugin-dts-accessor-in-type-literal-crash",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "devDependencies": {
+    "rolldown-plugin-dts": "0.25.2",
+    "tsdown": "0.22.2",
+    "typescript": "5.9.3"
+  }
+}
